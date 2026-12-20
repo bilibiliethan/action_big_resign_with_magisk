@@ -161,7 +161,7 @@ mv work/boot* boot/boot_real.img
 RETVAL=$?
 if [ $RETVAL -eq 0 ]; then
     cd boot
-    if [ -f output/init_boot.img ]; then
+    if [ -f ../output/init_boot.img ]; then
         cp boot_real.img ../output/boot.img
     else
 	cp -f boot_real.img boot.img
